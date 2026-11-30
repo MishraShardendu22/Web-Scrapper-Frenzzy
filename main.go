@@ -4,7 +4,7 @@ func main() {
 	// var allowedUrl []string
 	// allowedUrl = append(allowedUrl, "www.linkedin.com")
 
-	// linkedIn_posts := "https://www.linkedin.com/in/shardendumishra22/recent-activity/all"
+	// linkedIn_posts := "https://www.linkedin.com/in/mishrashardendu22/recent-activity/all"
 
 	// c := colly.NewCollector(
 	// 	colly.MaxDepth(2),
